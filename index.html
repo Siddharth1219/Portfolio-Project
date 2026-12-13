@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Siddharth Yadav — MERN Stack Developer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap">
+ <a class="logo" href="#home">SY<span>.</span></a>
+ <nav class="links" id="nav" aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+ <div class="right"><button class="ib" id="theme" aria-label="Toggle light or dark theme">◐</button><button class="ib burger" id="menu" aria-label="Open menu" aria-expanded="false">☰</button></div>
+</div></header>
+
+<div class="hero" id="home"><div class="wrap hgrid">
+ <div>
+  <span class="pill">Open to work</span>
+  <h1>Hi, I’m <span class="grad">Siddharth Yadav</span></h1>
+  <div class="role"><span id="typed"></span>|</div>
+  <p class="lead">I build fast, secure and responsive web apps, from the React interface to the Node.js API and the MongoDB behind it.</p>
+  <div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+ </div>
+ <div class="card code"><div class="bar"><i></i><i></i><i></i></div>
+<pre><code><span class="b">const</span> developer = {
+  <span class="k">name</span>: <span class="s">"Siddharth Yadav"</span>,
+  <span class="k">role</span>: <span class="s">"MERN Stack Developer"</span>,
+  <span class="k">stack</span>: [<span class="s">"React"</span>, <span class="s">"Node"</span>, <span class="s">"MongoDB"</span>],
+  <span class="k">base</span>: <span class="s">"Lucknow, India"</span>,
+  <span class="k">openToWork</span>: <span class="b">true</span>
+};</code></pre></div>
+</div></div>
+
+<main class="wrap">
+ <section id="about">
+  <div class="tag">01 · About</div><h2>A developer who cares about the details</h2>
+  <div class="about">
+   <div class="rv"><p>I’m a Computer Science student from Lucknow who loves turning ideas into working web apps. I build with the MERN stack, care about clean, responsive interfaces, and take security seriously, from hashed passwords to role-based access.</p>
+   <p>After a hands-on MERN internship at 3Skill, I’m looking for my first developer role where I can keep learning and ship real products.</p></div>
+   <div class="facts">
+    <div class="card fact rv"><b>3Skill</b><span>MERN developer intern</span></div>
+    <div class="card fact rv"><b>B.Tech CSE · 2027</b><span>School of Management Sciences, Lucknow</span></div>
+    <div class="card fact rv"><b>Cultural Head</b><span>Led college-wide events and teams</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="skills">
+  <div class="tag">02 · Skills</div><h2>What I work with</h2>
+  <div class="grid3">
+   <div class="card rv"><div class="ico">🎨</div><h3>Frontend</h3><div class="chips"><span class="chip">React.js</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Redux Toolkit</span></div></div>
+   <div class="card rv"><div class="ico">⚙️</div><h3>Backend</h3><div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">REST APIs</span><span class="chip">JWT Auth</span></div></div>
+   <div class="card rv"><div class="ico">🗄️</div><h3>Data &amp; Tools</h3><div class="chips"><span class="chip">MongoDB</span><span class="chip">Git &amp; GitHub</span><span class="chip">Postman</span></div></div>
+  </div>
+ </section>
+
+ <section id="projects">
+  <div class="tag">03 · Projects</div><h2>Things I’ve built</h2>
+  <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr))">
+   <article class="card proj rv"><div class="thumb">🌾</div><div class="pb"><h3>Agro Connect Hub</h3>
+    <p>A full-stack MERN platform with secure login using JWT tokens in HttpOnly cookies and role-based access to protected pages and APIs.</p>
+    <div class="chips"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">MongoDB</span><span class="chip">Redux</span></div>
+    <a class="btn" href="https://github.com/Siddharth1219" target="_blank" rel="noopener">View on GitHub →</a></div></article>
+   <article class="card proj rv"><div class="thumb alt">📊</div><div class="pb"><h3>FinTrack</h3>
+    <p>A personal finance dashboard that brings income, expenses and budgets together, with interactive charts and monthly summaries.</p>
+    <div class="chips"><span class="chip">React</span><span class="chip">JavaScript</span><span class="chip">Charts</span></div>
+    <a class="btn" href="https://github.com/Siddharth1219" target="_blank" rel="noopener">View on GitHub →</a></div></article>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="tag">04 · Contact</div><h2>Let’s work together</h2>
+  <div class="cgrid">
+   <div class="card rv">
+    <div class="row"><div class="ico">📧</div><div><small>Email</small><a href="mailto:siddharth.obr@gmail.com">siddharth.obr@gmail.com</a></div></div>
+    <div class="row"><div class="ico">📞</div><div><small>Phone</small><a href="tel:+919336974397">+91-9336974397</a></div></div>
+    <div class="row"><div class="ico">📍</div><div><small>Location</small>Lucknow, Uttar Pradesh, India</div></div>
+    <div class="row"><div class="ico">🔗</div><div><small>Profiles</small><a href="https://github.com/Siddharth1219" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/siddharth-yadav-330388253" target="_blank" rel="noopener">LinkedIn</a></div></div>
+   </div>
+   <form class="card rv" id="form" novalidate>
+    <div><label for="n">Name</label><input id="n" autocomplete="name"></div>
+    <div><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div>
+    <div><label for="m">Message</label><textarea id="m" rows="5"></textarea></div>
+    <button class="btn p" type="submit">Send message</button>
+    <div id="status" role="status"></div>
+   </form>
+  </div>
+ </section>
+ <footer>© <span id="yr"></span> Siddharth Yadav · Built with HTML, CSS and JavaScript</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
